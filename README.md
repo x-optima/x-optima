@@ -52,6 +52,7 @@
 
 | Проект | Результат | Основной стек |
 |--------|-----------|---------------|
+| [diplom](https://github.com/x-optima/diplom) | Дипломный проект: кластер Kubernetes в YC, CI/CD и мониторинг | Terraform · Ansible · Kubernetes · GitHub Actions |
 | [terraform6](https://github.com/x-optima/terraform6) | Облачный стенд приложения с базой данных, секретами и удалённым Terraform state | Yandex Cloud · Terraform · Ansible |
 | [teamcity](https://github.com/x-optima/teamcity) | CI/CD с тестированием и публикацией артефактов в облачной инфраструктуре | TeamCity · Nexus · Maven |
 | [monitoring4](https://github.com/x-optima/monitoring4) | Развёртывание мониторинга ВМ и настройка оповещений | Prometheus · Grafana · Alertmanager |
@@ -63,7 +64,7 @@
 
 ## English
 
-Completed the Netology DevOps program (2025–2026). Part-time, remote. Best repo: [terraform6](https://github.com/x-optima/terraform6).
+Completed the Netology DevOps program (2025–2026) with a capstone project: Kubernetes cluster in Yandex Cloud built with Terraform, Ansible, CI/CD and monitoring. Part-time, remote. Best repo: [diplom](https://github.com/x-optima/diplom).
 
 ---
 
