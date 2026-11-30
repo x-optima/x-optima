@@ -8,7 +8,7 @@
 
 Ищу удалённую команду в формате совместительства: Terraform, Ansible, CI, мониторинг на ВМ.
 
-[Telegram](https://t.me/kuchinvn) · [почта](mailto:vkuchin-home@yandex.ru) · [Max](https://set.ki/5wVk9Nj)
+[Telegram](https://t.me/kuchinvn) · [почта](mailto:vkuchin-home@yandex.ru) · [Сетка](https://set.ki/5wVk9Nj) · [Max](https://max.ru/u/f9LHodD0cOIkkaT8Hzefz95hEAkFU-UYixpD8K4XVJMlPES1KDY7sUMrOuA)
 
 **Портфолио:** [Netology-DevOps](https://github.com/x-optima/Netology-DevOps)
 
@@ -72,5 +72,6 @@ Completed the Netology DevOps program (2025–2026) with a capstone project: Kub
 
 - Email: [vkuchin-home@yandex.ru](mailto:vkuchin-home@yandex.ru)
 - Telegram: [@kuchinvn](https://t.me/kuchinvn)
-- Max: [set.ki/5wVk9Nj](https://set.ki/5wVk9Nj)
+- Сетка: [set.ki/5wVk9Nj](https://set.ki/5wVk9Nj)
+- Max: [max.ru](https://max.ru/u/f9LHodD0cOIkkaT8Hzefz95hEAkFU-UYixpD8K4XVJMlPES1KDY7sUMrOuA)
 - GitHub: [github.com/x-optima](https://github.com/x-optima)
