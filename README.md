@@ -4,7 +4,7 @@
 **Локация:** Россия, Республика Саха (Якутия)  
 **GitHub:** [@x-optima](https://github.com/x-optima)
 
-С июля 2025 — DevOps: курс Нетологии и стенды в Yandex Cloud.
+Завершил курс Нетологии «DevOps-инженер с нуля: расширенный курс» (2025–2026) — [сертификат](https://netology.ru/sharing/d93a440c19e38067dba31f313a7ad75a).
 
 Ищу удалённую команду в формате совместительства: Terraform, Ansible, CI, мониторинг на ВМ.
 
@@ -27,8 +27,8 @@
 
 ## Опыт
 
-**2025 – н.в. · Нетология, практика DevOps**  
-Программа «DevOps-инженер с нуля: расширенный курс». Стенды в Yandex Cloud: сеть, ВМ, IaC, CI/CD, мониторинг, логи, БД.
+**2025 – 2026 · Нетология, DevOps**  
+Программа «DevOps-инженер с нуля: расширенный курс» завершена. Стенды в Yandex Cloud: сеть, ВМ, IaC, CI/CD, мониторинг, логи, БД. [Сертификат](https://netology.ru/sharing/d93a440c19e38067dba31f313a7ad75a)
 
 ---
 
@@ -63,7 +63,7 @@
 
 ## English
 
-DevOps training + Yandex Cloud labs since July 2025. Part-time, remote. Best repo: [terraform6](https://github.com/x-optima/terraform6).
+Completed the Netology DevOps program (2025–2026) — [certificate](https://netology.ru/sharing/d93a440c19e38067dba31f313a7ad75a). Part-time, remote. Best repo: [terraform6](https://github.com/x-optima/terraform6).
 
 ---
 
